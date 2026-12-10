@@ -1,0 +1,34 @@
+
+PRODUCT DOCUMENTATION
+
+Product: Laptop Pro 15
+
+Category: Laptop
+
+Display: 15.6-inch Full HD display
+
+Processor: Intel Core i5
+
+RAM: 16 GB
+
+Storage: 512 GB SSD
+
+Warranty: 1 year manufacturer warranty
+
+Product Description:
+Laptop Pro 15 is designed for office productivity,
+programming and everyday computing.
+
+Product: Wireless Mouse X1
+
+Category: Computer Accessories
+
+Connectivity: 2.4 GHz wireless
+
+Battery: Rechargeable battery
+
+Warranty: 6 months
+
+Product Description:
+Wireless Mouse X1 provides wireless connectivity
+and ergonomic design for everyday computer usage.

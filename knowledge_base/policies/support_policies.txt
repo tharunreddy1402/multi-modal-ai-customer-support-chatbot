@@ -1,0 +1,27 @@
+
+CUSTOMER SUPPORT POLICIES
+
+1. Account Login Support
+
+If customers cannot log in, they should first
+check their internet connection and credentials.
+
+If the problem continues, they should use the
+official password reset process.
+
+2. Technical Support
+
+Customers should provide the error message,
+device type and application version when
+reporting a technical issue.
+
+3. Warranty Support
+
+Customers should provide their purchase invoice
+and product serial number when requesting
+warranty assistance.
+
+4. Customer Data Security
+
+Never request customer passwords, OTPs or
+complete payment card details.
