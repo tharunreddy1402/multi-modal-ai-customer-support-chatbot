@@ -4,6 +4,17 @@ An AI-powered customer support chatbot built with Python, LangChain, Groq LLMs, 
 
 The application supports text-based conversations, image understanding, voice-to-text transcription, intent detection, knowledge-base retrieval, order-status lookups, conversation memory, and response evaluation.
 
+
+## 🚀 Live Demo
+
+- **Live Application:** [Try the Chatbot](https://multi-modal-ai-customer-support-chatbot-kmnpdbqkn7jgfthkaxwsdg.streamlit.app/)
+- **Backend API:** [Customer Order API](https://multi-modal-ai-customer-support-chatbot.onrender.com)
+- **API Documentation:** [FastAPI Swagger Docs](https://multi-modal-ai-customer-support-chatbot.onrender.com/docs)
+- **GitHub Repository:** [View Source Code](https://github.com/tharunreddy1402/multi-modal-ai-customer-support-chatbot)
+
+The application is deployed using Streamlit Community Cloud and Render.
+
+
 ## Features
 
 - **AI-powered conversations:** Generate customer support responses using Groq's `openai/gpt-oss-120b` model through LangChain.
@@ -243,6 +254,33 @@ Evaluation scores and feedback are stored in SQLite and displayed in the Streaml
 
 **Note:** The evaluator uses an LLM to assess responses. Its scores are useful diagnostic signals, not independent ground-truth measurements.
 
+
+## ☁️ Deployment
+
+The application is deployed using two cloud services:
+
+### Frontend – Streamlit Community Cloud
+Hosts the interactive chatbot interface.
+
+Live Application:
+https://multi-modal-ai-customer-support-chatbot-kmnpdbqkn7jgfthkaxwsdg.streamlit.app/
+
+### Backend – Render
+Hosts the FastAPI mock customer order service.
+
+API:
+https://multi-modal-ai-customer-support-chatbot.onrender.com
+
+API Documentation:
+https://multi-modal-ai-customer-support-chatbot.onrender.com/docs
+
+### Cloud Configuration
+- GROQ_API_KEY
+- ORDER_API_URL
+
+Cloud environment variables are configured through Streamlit Community Cloud Secrets.
+
+
 ## Current Scope and Limitations
 
 - The order service uses predefined mock data rather than a real retailer backend.
@@ -251,14 +289,16 @@ Evaluation scores and feedback are stored in SQLite and displayed in the Streaml
 - Evaluation scores are LLM-generated and should not be treated as a formal benchmark.
 - Token usage and cost displays represent tracked response-generation usage and estimates, not necessarily every LLM call made by the application.
 
-## Future Enhancements
+## 🔮 Future Enhancements
 
 - Integrate a real order-management backend.
 - Connect image analysis results to persistent chat history.
 - Add text-to-speech functionality.
-- Improve evaluation with independent benchmark datasets.
-- Add authentication and role-based access.
-- Deploy the application to a cloud platform.
+- Improve evaluation using independent benchmark datasets.
+- Add authentication and role-based access control.
+- Improve cloud database persistence and scalability.
+- Implement advanced monitoring and logging.
+
 
 ## Author
 
