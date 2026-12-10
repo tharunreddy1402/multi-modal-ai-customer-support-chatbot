@@ -434,11 +434,15 @@ class ChatBot:
     def get_live_order_status(self, order_id):
 
         try:
-            response = requests.get(
-                f"http://127.0.0.1:8000/orders/{order_id}",
-                timeout=5
-            )
+            api_base_url = os.getenv(
+                "ORDER_API_URL",
+                "http://127.0.0.1:8000"
+            ).rstrip("/")
 
+            response = requests.get(
+                f"{api_base_url}/orders/{order_id}",
+                timeout=10
+            )
             if response.status_code == 404:
                 return "Order not found. Please verify your order ID."
 
