@@ -18,6 +18,20 @@ The application supports text-based conversations, image understanding, voice-to
 - **Evaluation dashboard:** View evaluation scores and historical results in Streamlit.
 - **Automated tests:** Run predefined customer-support scenarios to check response behavior.
 
+## Application Screenshots
+
+### Main Chatbot Interface
+![Chatbot UI](screenshots/chatbot-ui.png)
+
+### Image Understanding
+![Image Analysis](screenshots/image-analysis.png)
+
+### Voice Transcription
+![Voice Transcription](screenshots/voice-transcription.png)
+
+### Evaluation Dashboard
+![Evaluation Dashboard](screenshots/evaluation-dashboard.png)
+
 ## Technology Stack
 
 | Component | Technology |
